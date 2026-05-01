@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-portable/
+dist-singleportable/
+dist-singleportable2/
+dist-singleportable3/
+dist-singleportable4/
+
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

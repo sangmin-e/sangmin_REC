@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';">
+  <title>SangminSound-REC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="title-bar">
+      <img src="rec.png" class="app-icon" alt="icon" />
+      <span class="app-title">SangminSound-REC</span>
+    </div>
+
+    <div class="visualizer-container">
+      <canvas id="canvas" width="260" height="80"></canvas>
+    </div>
+
+    <div class="timer" id="timer">00:00:00</div>
+
+    <div class="status-row">
+      <span class="dot" id="dot"></span>
+      <span class="status-text" id="statusText">준비</span>
+    </div>
+
+    <button class="rec-btn" id="recBtn">
+      <span id="recBtnLabel">● REC</span>
+    </button>
+
+    <div class="save-info" id="saveInfo"></div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
